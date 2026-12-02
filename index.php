@@ -1,5 +1,5 @@
 <?php
-// index.php - halaman profil personil (HTML5 semantik, konten dari database)
+
 require 'koneksi.php';
 
 function e($s) { return htmlspecialchars((string)$s, ENT_QUOTES, 'UTF-8'); }

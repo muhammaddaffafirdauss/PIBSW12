@@ -53,11 +53,11 @@ CREATE TABLE IF NOT EXISTS kontak (
 
 -- Data contoh (silakan ubah lewat halaman admin)
 INSERT INTO biodata (nim, nama, agama, tanggal_lahir, tempat_lahir) VALUES
-('0000000000', 'Muhammad Daffa Firdaus', 'Islam', '2004-01-01', 'Tangerang');
+('2025081028', 'Muhammad Daffa Firdaus', 'Islam', '2007-06-14', 'Tangerang');
 
 INSERT INTO pendidikan (jenjang, institusi, tahun_masuk, tahun_lulus) VALUES
-('SMA/SMK', 'Isi nama sekolah', '2019', '2022'),
-('S1 Sistem Informasi', 'Fakultas Teknologi dan Desain', '2023', 'Sekarang');
+('SMA', 'SMA Al Mubarak', '2022', '2025'),
+('S1 Sistem Informasi', 'Fakultas Teknologi dan Desain', '2025', 'Sekarang');
 
 INSERT INTO pengalaman (posisi, organisasi, periode, deskripsi) VALUES
 ('Anggota Divisi Riset Akademik', 'HIMA Sistem Informasi', '2025 - 2026', 'Menyusun materi HTML dan CSS untuk mahasiswa baru pada program kerja AKADAY.');
@@ -73,4 +73,4 @@ INSERT INTO publikasi (judul, penerbit, tahun) VALUES
 INSERT INTO hobi (nama_hobi) VALUES ('Pemrograman'), ('Membaca'), ('Olahraga');
 
 INSERT INTO kontak (platform, akun) VALUES
-('Twitter', '@akun'), ('FB', '@akun'), ('Instagram', '@akun');
+('Twitter', '@Daffa1467'), ('FB', '@daffa14'), ('Instagram', '@daffamdfr');

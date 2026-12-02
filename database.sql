@@ -51,7 +51,6 @@ CREATE TABLE IF NOT EXISTS kontak (
   akun VARCHAR(100) NOT NULL
 );
 
--- Data contoh (silakan ubah lewat halaman admin)
 INSERT INTO biodata (nim, nama, agama, tanggal_lahir, tempat_lahir) VALUES
 ('2025081028', 'Muhammad Daffa Firdaus', 'Islam', '2007-06-14', 'Tangerang');
 

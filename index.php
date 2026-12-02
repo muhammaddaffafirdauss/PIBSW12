@@ -22,7 +22,7 @@ $bio   = ambil($koneksi, "SELECT * FROM biodata ORDER BY id LIMIT 1");
 $bio   = $bio[0] ?? ['nama' => 'Nama Personil'];
 $hobi  = ambil($koneksi, "SELECT * FROM hobi ORDER BY id");
 $kontak = ambil($koneksi, "SELECT * FROM kontak ORDER BY id");
-$namaWeb = "Profil Personil";
+$namaWeb = "Profil Daffa";
 $slogan  = "Portofolio Mahasiswa Sistem Informasi";
 ?>
 <!DOCTYPE html>
